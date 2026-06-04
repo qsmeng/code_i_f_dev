@@ -1,0 +1,14 @@
+{
+  "name": "Python Web App MiniProgram Dev",
+  "dockerFile": "Dockerfile",
+  "workspaceFolder": "/workspaces/code_i_f_dev",
+  "settings": {
+    "terminal.integrated.shell.linux": "/bin/bash"
+  },
+  "extensions": [
+    "ms-python.python",
+    "esbenp.prettier-vscode"
+  ],
+  "forwardPorts": [8000],
+  "postCreateCommand": "pip install -r backend/requirements.txt && cd web && npm install && cd ../app && npm install"
+}

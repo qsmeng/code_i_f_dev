@@ -1,0 +1,8 @@
+<view class="page">
+  <view class="header">小程序实例</view>
+  <view class="section">
+    <input placeholder="输入名字" value="{{name}}" bindinput="onInput" />
+    <button bindtap="onGreet">请求后端</button>
+    <text class="result">{{greeting}}</text>
+  </view>
+</view>

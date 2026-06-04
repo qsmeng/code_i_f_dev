@@ -1,0 +1,12 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "code-i-f-dev-mini-program",
+  "appid": "touristappid",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": false
+  }
+}
